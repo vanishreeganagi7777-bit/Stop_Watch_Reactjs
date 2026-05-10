@@ -1,0 +1,219 @@
+/* Import Modern Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #111827, #020617);
+  min-height: 100vh;
+}
+
+/* Main Container */
+.main{
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  gap: 80px;
+}
+
+/* Stopwatch Card */
+.Stopwatch{
+  width: 100%;
+  max-width: 450px;
+  padding: 40px 30px;
+  border-radius: 28px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.45),
+    0 0 25px rgba(59, 130, 246, 0.12);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+
+  transition: transform 0.3s ease;
+}
+
+.Stopwatch:hover{
+  transform: translateY(-4px);
+}
+
+/* Heading */
+.main h1{
+  color: white;
+  font-size: 4.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 25px; /* GAP BETWEEN H1 AND DISPLAY */
+  text-align: center;
+  font-family:monospace;
+  
+  text-shadow:
+    0 0 10px rgba(255, 255, 255, 0.4),
+    0 0 20px rgba(0, 255, 255, 0.3);
+}
+
+/* Inner Content */
+.stopwatch{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Timer Display */
+.display{
+  width: 100%;
+  text-align: center;
+
+  font-size: 4rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+
+  color: #ffffff;
+
+  padding: 25px 15px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.06);
+
+  box-shadow:
+    inset 0 0 12px rgba(255, 255, 255, 0.05),
+    0 0 20px rgba(0, 255, 255, 0.12);
+
+  text-shadow:
+    0 0 8px rgba(255, 255, 255, 0.5),
+    0 0 18px rgba(0, 255, 255, 0.5);
+
+  overflow-x: auto;
+}
+
+/* Controls Section */
+.controls{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+/* Common Button Styling */
+.controls button{
+  border: none;
+  outline: none;
+
+  padding: 14px 26px;
+  border-radius: 14px;
+
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+
+  cursor: pointer;
+
+  color: white;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    opacity 0.25s ease;
+
+  backdrop-filter: blur(10px);
+}
+
+/* Hover Animation */
+.controls button:hover{
+  transform: translateY(-3px) scale(1.03);
+}
+
+.controls button:active{
+  transform: scale(0.96);
+}
+
+/* Start Button */
+.start-button{
+  background: linear-gradient(135deg, #00ff99, #00c853);
+
+  box-shadow:
+    0 0 10px rgba(0, 255, 153, 0.6),
+    0 0 25px rgba(0, 255, 153, 0.35);
+}
+
+.start-button:hover{
+  box-shadow:
+    0 0 15px rgba(0, 255, 153, 0.9),
+    0 0 35px rgba(0, 255, 153, 0.5);
+}
+
+/* Stop Button */
+.stop-button{
+  background: linear-gradient(135deg, #ff4d6d, #d90429);
+
+  box-shadow:
+    0 0 10px rgba(255, 77, 109, 0.6),
+    0 0 25px rgba(255, 77, 109, 0.35);
+}
+
+.stop-button:hover{
+  box-shadow:
+    0 0 15px rgba(255, 77, 109, 0.9),
+    0 0 35px rgba(255, 77, 109, 0.5);
+}
+
+/* Reset Button */
+.reset-button{
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+
+  box-shadow:
+    0 0 10px rgba(59, 130, 246, 0.6),
+    0 0 25px rgba(59, 130, 246, 0.35);
+}
+
+.reset-button:hover{
+  box-shadow:
+    0 0 15px rgba(59, 130, 246, 0.9),
+    0 0 35px rgba(59, 130, 246, 0.5);
+}
+
+/* Responsive Design */
+@media (max-width: 500px){
+
+  .Stopwatch{
+    padding: 30px 20px;
+  }
+
+  .display{
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    padding: 20px 10px;
+  }
+
+  .controls{
+    gap: 12px;
+  }
+
+  .controls button{
+    width: 100%;
+    max-width: 220px;
+  }
+
+  .stopwatch h1{
+    font-size: 1.8rem;
+  }
+}
